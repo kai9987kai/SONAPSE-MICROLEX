@@ -1,0 +1,42 @@
+{
+  "protocol": "M04/M09",
+  "starting_package": "gru-23-row4",
+  "updates": 80,
+  "batch": 8,
+  "sampler_seed": 408,
+  "teacher": "Rayling INT8 wordparts 59ddb22 CC0",
+  "results": {
+    "supervised": {
+      "bytes": 54039,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 7.910513875887692,
+        "top1": 0.1967428183668853
+      }
+    },
+    "qat": {
+      "bytes": 54031,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 7.901572395590034,
+        "top1": 0.1958832843248134
+      }
+    },
+    "distilled": {
+      "bytes": 54026,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 7.9137837183159965,
+        "top1": 0.19692377290205837
+      }
+    },
+    "qat-distilled": {
+      "bytes": 54004,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 7.941102454946496,
+        "top1": 0.19398326170549648
+      }
+    }
+  }
+}

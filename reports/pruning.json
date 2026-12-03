@@ -1,0 +1,64 @@
+{
+  "protocol": "M07/M08",
+  "source": "gru-23-row4",
+  "calibration_dialogues": 12,
+  "results": {
+    "causal": {
+      "removed": [
+        39,
+        14,
+        36,
+        24,
+        31,
+        17,
+        34,
+        3
+      ],
+      "max_logit_difference_before_requantization": 1.430511474609375e-06,
+      "bytes": 45063,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 8.340985937935827,
+        "top1": 0.1744401719068084
+      }
+    },
+    "magnitude": {
+      "removed": [
+        6,
+        13,
+        27,
+        5,
+        17,
+        39,
+        38,
+        16
+      ],
+      "max_logit_difference_before_requantization": 1.430511474609375e-06,
+      "bytes": 45069,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 8.733150598179641,
+        "top1": 0.15163990047500567
+      }
+    },
+    "random": {
+      "removed": [
+        18,
+        10,
+        15,
+        1,
+        21,
+        35,
+        31,
+        29
+      ],
+      "max_logit_difference_before_requantization": 1.430511474609375e-06,
+      "bytes": 45070,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 8.588812621826087,
+        "top1": 0.15724949106536984
+      }
+    }
+  }
+}

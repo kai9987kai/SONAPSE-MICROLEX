@@ -1,0 +1,73 @@
+{
+  "budget": 143028,
+  "eligible": 163,
+  "selection": "five nearest alternative allocations at or below frozen export size; no loss used in selection",
+  "controls": [
+    {
+      "bytes": 143026,
+      "int8_matrices": [
+        "pos",
+        "blocks.0.out.weight",
+        "blocks.1.qkv.weight",
+        "blocks.1.ff.2.weight"
+      ],
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 5.115069873583014,
+        "top1": 0.36625197919022845
+      }
+    },
+    {
+      "bytes": 143008,
+      "int8_matrices": [
+        "blocks.0.qkv.weight",
+        "blocks.0.ff.0.weight",
+        "blocks.1.ff.0.weight"
+      ],
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 5.121890199519233,
+        "top1": 0.36521149061298347
+      }
+    },
+    {
+      "bytes": 142989,
+      "int8_matrices": [
+        "blocks.0.ff.2.weight",
+        "blocks.1.qkv.weight",
+        "blocks.1.ff.2.weight"
+      ],
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 5.1450427021882925,
+        "top1": 0.3637638543315992
+      }
+    },
+    {
+      "bytes": 142984,
+      "int8_matrices": [
+        "blocks.0.qkv.weight",
+        "blocks.0.ff.0.weight",
+        "blocks.0.ff.2.weight"
+      ],
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 5.113810048047545,
+        "top1": 0.3662972178240217
+      }
+    },
+    {
+      "bytes": 142981,
+      "int8_matrices": [
+        "blocks.0.qkv.weight",
+        "blocks.0.out.weight",
+        "blocks.1.qkv.weight"
+      ],
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 5.113977788962809,
+        "top1": 0.36335670662745984
+      }
+    }
+  ]
+}
