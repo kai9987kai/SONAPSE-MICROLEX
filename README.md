@@ -24,24 +24,14 @@ The first campaign extends the [Rayling wordparts experiment from AI Village](ht
 
 ## Experimental results
 
-The committed [compression campaign](reports/compression.json) evaluates all three variants on the same 160 development dialogues, containing 22,105 assistant prediction targets (wordpieces and end tokens). Lower bits per target is better; higher top-1 accuracy is better.
+| Wordparts export | Package bytes | Development bits/target | Held-out test bits/target |
+|---|---:|---:|---:|
+| Original INT8 | 253,916 | 4.97899 | 5.04943 |
+| Original row INT4 | 147,781 | 5.16893 | — |
+| MICROLEX lossless repack of row INT4 | 124,010 | 5.16893 | 5.23894 |
+| MICROLEX adaptive INT4/INT8 | 143,028 | 5.08519 | 5.15186 |
 
-| Model / package | Complete bytes | Bits / target | Top-1 accuracy |
-| --- | ---: | ---: | ---: |
-| Upstream Rayling INT8 | 253,916 | 4.97899 | 38.17% |
-| [MICROLEX row-scaled INT4](exports/rayling-row4.microlex) | **124,010** | 5.16893 | 36.04% |
-| [MICROLEX adaptive INT4/INT8](exports/rayling-adaptive.microlex) | 143,028 | 5.08519 | 36.81% |
-
-The upstream size counts its weights and model JSON; the MICROLEX sizes count the complete compressed files. Runtime code and working memory are not included in any of these package-size figures.
-
-The adaptive variant:
-- Uses approximately **43.67% less package storage** than upstream INT8 (about 1.78× smaller).
-- Reduces development loss by **0.08373 bits per target** relative to MICROLEX row4, at a cost of 19,018 additional bytes.
-- Has approximately 2.13% higher loss than upstream INT8 on this development split; it narrowly misses the proposed 2% loss threshold here.
-
-A [paired dialogue bootstrap](reports/paired.json) reports a 95% interval of **−0.09357 to −0.07433 bits per target** for adaptive minus row4 (10,000 resamples, seed 2026). This supports the improvement on the measured development set, not a universal guarantee.
-
-The row4 package is about 51.16% smaller than the upstream INT8 package. Repackaging the upstream row4 tensors into a compressed container is distinct from improving the learned model; the adaptive variant also changes the precision allocation.
+The original and repacked row-INT4 exports have identical decoded weights. Evaluation scores assistant wordpieces and turn ends. All runtime computation expands weights to floating point. See [the scientific report](reports/SCIENTIFIC_REPORT.md), [negative findings](reports/NEGATIVE_RESULTS.md) and [source attribution](evidence/ATTRIBUTION.md).
 
 ### What remains unverified
 

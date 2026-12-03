@@ -1,0 +1,9 @@
+{
+  "method": "lowercase dialogue word trigram TF-IDF cosine >= .90; min_df=2",
+  "exact": {
+    "fit-dev": 0,
+    "fit-test": 0,
+    "dev-test": 0
+  },
+  "candidates": []
+}

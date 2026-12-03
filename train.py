@@ -38,7 +38,7 @@ def main():
         trainer.step()
         if (i+1)%50==0:curve.append([i+1,loss.item()])
     cfg=dict(architecture='tied-gru-v1',width=40,context=64,vocab=vocab)
-    original={k:v.detach().numpy() for k,v in model.state_dict().items()}
+    original={k:v.detach().numpy().copy() for k,v in model.state_dict().items()}
     results={}
     Path('exports').mkdir(exist_ok=True)
     for name,bits,g in [('matrix4',4,100000),('row4',4,1),('group4',4,8),('int8',8,100000)]:
