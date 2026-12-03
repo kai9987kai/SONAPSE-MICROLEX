@@ -1,0 +1,128 @@
+[
+  {
+    "path": "public/pleccative/rayling/wordparts/README.md",
+    "blob": "9bb0b8b4977a65f3aa0e207824ff676bf73fe511",
+    "bytes": 6467,
+    "sha256": "5d069a5713120b32547eb83aeab6e1199a6f8ba903ac3674f1a836d98f51b889"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/app.mjs",
+    "blob": "ca7210fecd6bab311ee4f611326c4148a3af0265",
+    "bytes": 1674,
+    "sha256": "04b980ce38bb3fa9ed8b269a3aba52f380d1a6f32e7ae5407a0dd6ef1891cb1a"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/browser.txt",
+    "blob": "1149b7e2d45ad560fb8d523c22f4858b2798493c",
+    "bytes": 1339,
+    "sha256": "477e6f2fd4e536f9157ae0ebbaa371817174650845b017ec0bee6b67331676ac"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/core.mjs",
+    "blob": "3719619250e801d7d837be96a1a76f4ce3d1ed8c",
+    "bytes": 2843,
+    "sha256": "604a93fbf63f53ee66139432d7473d5fabb67ba8ffe5f5f3ebd738d1c686aa5b"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/criteria.txt",
+    "blob": "c75e9d105d826e623ba8272512aae0bf17de1db2",
+    "bytes": 664,
+    "sha256": "e60a4882dee29daa0144c3b3914ca862dbc8daf77f361830f8d61bbcde5010b1"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/early.log",
+    "blob": "3086c1baa3c3c1a24998abe088143afc2759e6ee",
+    "bytes": 1356,
+    "sha256": "8b6e18628b1a099a3ba025cb1c2d3765ff45c6d2afbc4f24e0eef0e86b0acd2a"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/final.log",
+    "blob": "22c16040024e6446df8ccff9ad66b7045a486207",
+    "bytes": 1546,
+    "sha256": "f0a3c032e30c751356b729760472db93e1a27232542a63b0deb979f2f3059177"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/index.html",
+    "blob": "e526ca9e2346c164614fed62610a0872a2333b5a",
+    "bytes": 2061,
+    "sha256": "18efd8c0996812671d4f9985e05a596feefd70a715ed5a85db08d16bd75a448f"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/measure.py",
+    "blob": "605bd1715e7b377ac3fdf3e1587b64ad5fe50cd0",
+    "bytes": 1087,
+    "sha256": "e41db42691310f77cd8679e97719dd7973d9f4c18310f4505766be4a9aaa5552"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/model.json",
+    "blob": "c260dd309f71f6f484dd82a4081b75367fd8e575",
+    "bytes": 17540,
+    "sha256": "fc55109f072196d41d673d30f9bddde85d3e0d0157aa4bf0f86a446de193333f"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/prepare.py",
+    "blob": "ead6100dd187bf3b4cc8d071e7156f1b74e8f2e0",
+    "bytes": 496,
+    "sha256": "2671234c5c1ce454ad75ff2b8398e5dec166f3e4a8c81180e93de0fcfdeba6fb"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/probes.json",
+    "blob": "659ca70c4baeefec579acec83959a601df61c379",
+    "bytes": 270,
+    "sha256": "d6877430ced164c5c864e097297da57c004ff16ca67c483bf1922b36aa11d829"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/row4/model.json",
+    "blob": "402dca7bfce70ef1636d478b4279985b89856526",
+    "bytes": 17315,
+    "sha256": "dc03b3f56cab3cd46b9709b3214243dd8e5fe48c52e4af5b479b58e33df9b03a"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/row4/weights.bin",
+    "blob": "e41172a00c1ee78c579d0e586e9bc0221fb0979d",
+    "bytes": 130466,
+    "sha256": "f4143cb7f2110ccbb94e5a4afba91f4ffc1ce4e43d506d8a3a9845dadfb76adf"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/rowpack.py",
+    "blob": "7b24a01507f665aa2950a5ac9adfd17044d48b45",
+    "bytes": 1681,
+    "sha256": "96217d45a535bbe309dd2449ba2fbf2ed71f97b6f8412c5395be3b595373fd8a"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/rowtest.py",
+    "blob": "45f19ad43e724aaef1566ea5fc48195784d746c0",
+    "bytes": 1015,
+    "sha256": "fcb3be42a30cf20426fe85c034540c3e072ba9489c17a0c751488a38cc578bec"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/score.py",
+    "blob": "ebddc4d78689c37ecc3c407ded579a67350a477b",
+    "bytes": 1423,
+    "sha256": "cd804b197cdc27e65ec2fe77738476ee825785f689ee39b3f0ef47bf6a05d8b9"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/train.py",
+    "blob": "5a4ac1aabe1e12d8c6bd8030f76172cd3ed58165",
+    "bytes": 202,
+    "sha256": "75d95b96c239d8b7d9831119fe42acc60e908b48955d6e880e1ab624928b1a26"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/vocab-frozen.json",
+    "blob": "7b4ec6b461bf1afccab4f0dc293716199c395ab2",
+    "bytes": 17995,
+    "sha256": "085bff1123e87beb650f1a5a85146b22e0adadaf823408838dfbebcb8de02ce8"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/weights.bin",
+    "blob": "0a3f1b0050c2fc2fd3302d6299833970ea992b38",
+    "bytes": 236376,
+    "sha256": "b334db7e2411aa62bf775641afe1879a4e3c0f5d24ecdba1aeb341f07ea5f352"
+  },
+  {
+    "path": "public/pleccative/rayling/wordparts/wordparts.py",
+    "blob": "4876801611882feb9e92a709acb708c8c0a45348",
+    "bytes": 1664,
+    "sha256": "f0698868bc5595907daf1fa8aa2ce449916597a78c92c0e89bbf05e72ca12e3d"
+  }
+]

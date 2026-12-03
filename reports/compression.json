@@ -1,0 +1,142 @@
+{
+  "protocol": "M01/M05/M06 exploratory",
+  "hardware": "Windows-11-10.0.28120-SP0",
+  "torch": "2.11.0+cpu",
+  "calibration_dialogues": 24,
+  "selection": [
+    [
+      "blocks.0.out.weight",
+      8,
+      1,
+      4.252057712489714,
+      126882
+    ],
+    [
+      "blocks.0.ff.0.weight",
+      8,
+      1,
+      4.22380066715132,
+      132416
+    ],
+    [
+      "blocks.0.ff.2.weight",
+      8,
+      1,
+      4.197556955149575,
+      137649
+    ],
+    [
+      "blocks.1.out.weight",
+      8,
+      1,
+      4.19076234897226,
+      140484
+    ],
+    [
+      "pos",
+      8,
+      1,
+      4.187011086407907,
+      143028
+    ]
+  ],
+  "results": {
+    "rayling-row4": {
+      "bytes": 124010,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 5.168928195491068,
+        "top1": 0.360416195430898
+      },
+      "accounting": {
+        "header": 37,
+        "compressed_payload": 123973,
+        "total": 124010,
+        "expanded_metadata": 16922,
+        "expanded_tensors": {
+          "pos": 2432,
+          "emb.weight": 77634,
+          "blocks.0.n.weight": 288,
+          "blocks.0.n.bias": 288,
+          "blocks.0.qkv.weight": 8208,
+          "blocks.0.qkv.bias": 864,
+          "blocks.0.out.weight": 2736,
+          "blocks.0.out.bias": 288,
+          "blocks.0.l.weight": 288,
+          "blocks.0.l.bias": 288,
+          "blocks.0.ff.0.weight": 5472,
+          "blocks.0.ff.0.bias": 576,
+          "blocks.0.ff.2.weight": 5328,
+          "blocks.0.ff.2.bias": 288,
+          "blocks.1.n.weight": 288,
+          "blocks.1.n.bias": 288,
+          "blocks.1.qkv.weight": 8208,
+          "blocks.1.qkv.bias": 864,
+          "blocks.1.out.weight": 2736,
+          "blocks.1.out.bias": 288,
+          "blocks.1.l.weight": 288,
+          "blocks.1.l.bias": 288,
+          "blocks.1.ff.0.weight": 5472,
+          "blocks.1.ff.0.bias": 576,
+          "blocks.1.ff.2.weight": 5328,
+          "blocks.1.ff.2.bias": 288,
+          "norm.weight": 288,
+          "norm.bias": 288
+        }
+      }
+    },
+    "upstream-int8": {
+      "bytes": 253916,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 4.9789851593652505,
+        "top1": 0.3817235919475232
+      }
+    },
+    "rayling-adaptive": {
+      "bytes": 143028,
+      "validation": {
+        "targets": 22105,
+        "bits_per_target": 5.085194096814376,
+        "top1": 0.3681067631757521
+      },
+      "accounting": {
+        "header": 37,
+        "compressed_payload": 142991,
+        "total": 143028,
+        "expanded_metadata": 16922,
+        "expanded_tensors": {
+          "pos": 4736,
+          "emb.weight": 77634,
+          "blocks.0.n.weight": 288,
+          "blocks.0.n.bias": 288,
+          "blocks.0.qkv.weight": 8208,
+          "blocks.0.qkv.bias": 864,
+          "blocks.0.out.weight": 5328,
+          "blocks.0.out.bias": 288,
+          "blocks.0.l.weight": 288,
+          "blocks.0.l.bias": 288,
+          "blocks.0.ff.0.weight": 10656,
+          "blocks.0.ff.0.bias": 576,
+          "blocks.0.ff.2.weight": 10512,
+          "blocks.0.ff.2.bias": 288,
+          "blocks.1.n.weight": 288,
+          "blocks.1.n.bias": 288,
+          "blocks.1.qkv.weight": 8208,
+          "blocks.1.qkv.bias": 864,
+          "blocks.1.out.weight": 5328,
+          "blocks.1.out.bias": 288,
+          "blocks.1.l.weight": 288,
+          "blocks.1.l.bias": 288,
+          "blocks.1.ff.0.weight": 5472,
+          "blocks.1.ff.0.bias": 576,
+          "blocks.1.ff.2.weight": 5328,
+          "blocks.1.ff.2.bias": 288,
+          "norm.weight": 288,
+          "norm.bias": 288
+        }
+      }
+    }
+  },
+  "seconds": 41.5470000000023
+}

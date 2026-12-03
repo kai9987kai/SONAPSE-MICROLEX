@@ -1,0 +1,360 @@
+[
+  {
+    "name": "SONAPSE-central",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-central",
+    "status": 200,
+    "commit": "23c39c025d2b4d9c4cb5dc03069bbc0eae512510",
+    "license": null,
+    "entries": [
+      ".gitignore",
+      "AGENTS.md",
+      "README.md",
+      "RESEARCH_INDEX.md",
+      "packages",
+      "pyproject.toml",
+      "research",
+      "src"
+    ],
+    "readme_excerpt": "# SONAPSE-CENTRAL\n\n**Owner:** Kai Piper (`kai9987kai`)  \n**Shared Infrastructure:** `nexus-research>=0.1.0`  \n\n## Scope\nSONAPSE-CENTRAL is the longitudinal research programme for:\n- Connectome research & synthetic neurons\n- Structural plasticity, pruning, and neurogenesis\n- Dual-soma axonal grafts & dendritic integration\n- Neuromodulation, developmental intelligence, and computational imagination\n- Connectome exchange (`SONAPSE-SCX`) and regenerative intelligence\n\n## Usage\n```bash\npip install -e ../nexus_research\npip install -e .\nnexus campaign create --programme sonapse --tier smoke\nnexus campaign start\n```\n\n## Scientific Limitations\nComputational connectome simulations are engineering abst"
+  },
+  {
+    "name": "SUPERMIX-central",
+    "url": "https://api.github.com/repos/kai9987kai/SUPERMIX-central",
+    "status": 200,
+    "commit": "0cee80b1fa805684d5f6219c92d8f22e177a7611",
+    "license": null,
+    "entries": [
+      ".gitignore",
+      "AGENTS.md",
+      "README.md",
+      "RESEARCH_INDEX.md",
+      "pyproject.toml",
+      "research",
+      "src"
+    ],
+    "readme_excerpt": "# SUPERMIX-CENTRAL\n\n**Owner:** Kai Piper (`kai9987kai`)  \n**Shared Infrastructure:** `nexus-research>=0.1.0`  \n\n## Scope\nSUPERMIX-CENTRAL is the longitudinal research programme for:\n- Machine-learning architectures & Mixture-of-Experts (MoE) routing\n- Model training, continuation, grafting, and distillation\n- Specialist model communication & continual learning\n- Failure-guided learning (`SUPERMIX-ANTIPODE`) and evaluation\n\n## Usage\n```bash\npip install -e ../nexus_research\npip install -e .\nnexus campaign create --programme supermix --tier smoke\nnexus campaign start\n```\n\n## Scientific Limitations\nCPU-first bounded experiments measure small-scale behaviour and do not establish large-scale GPU c"
+  },
+  {
+    "name": "SONAPSE-PICO",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-PICO",
+    "status": 200,
+    "commit": "fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "entries": [
+      ".gitignore",
+      "CODE_OF_CONDUCT.md",
+      "LICENSE",
+      "README.md",
+      "SECURITY.md",
+      "experiments",
+      "exports",
+      "reports",
+      "run_viewer.ps1",
+      "src",
+      "tests"
+    ],
+    "readme_excerpt": "# SONAPSE-PICO\n\nMegabyte-scale standalone recurrent agents. Train with teachers, distil, prune and quantize, then deploy a single `.pico` file that runs on NumPy alone.\n\n**Results and honest limitations:** [reports/REPORT.md](reports/REPORT.md)\n\n## Setup (Windows CPU)\n```powershell\npip install numpy==2.4.3 torch==2.11.0 psutil pytest\n```\nThe runtime needs **NumPy only**. Torch is for training only.\n\n## GUI\n```powershell\npowershell -File run_viewer.ps1      # http://127.0.0.1:5185\n```\n- **Watch:** episodes computed live from any exported `.pico`, with the hidden-state heatmap and action probabilities.\n- **Live learning:** keeps training a chosen model after export. It runs DAgger rounds (agen"
+  },
+  {
+    "name": "SONAPSE-PICO2",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-PICO2",
+    "status": 404
+  },
+  {
+    "name": "SONAPSE-PLATONIC",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-PLATONIC",
+    "status": 200,
+    "commit": "a9c86fb85e6c1f1356f9390bca7bc12781eafc03",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "entries": [
+      ".claude",
+      ".gitignore",
+      "CODE_OF_CONDUCT.md",
+      "LICENSE",
+      "README.md",
+      "SECURITY.md",
+      "START-GUI.cmd",
+      "docs",
+      "evidence_export",
+      "experiments",
+      "observatory",
+      "pyproject.toml",
+      "release",
+      "reports",
+      "src",
+      "tests"
+    ],
+    "readme_excerpt": "# SONAPSE-PLATONIC / SUPERMIX-PLATONIC\n\nRepresentation alignment (Plato's Key\u2013style Procrustes and alternatives), latent packets,\nmulti-teacher distillation, selective fine-tuning (LoRA, preservation losses), reversible\nstructural pruning with a lifecycle state machine, causal importance, Platonic pruning,\nneurogenesis, neural grafts into SONAPSE-topology connectomes, continual learning and a\ngridworld agent. CPU-first, using **genuine artifacts from the local NEXUS central banks**.\n\n## What the pilot found\n\nThis five-seed exploratory pilot used synthetic 16-dimensional, four-class tasks. Ridge alignment scored 92.2%, versus 90.5% for Procrustes and 26.3% with a random map. Conventional dist"
+  },
+  {
+    "name": "SONAPSE-SUPERMIX-PROMETHEAN",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+    "status": 200,
+    "commit": "1c66983b042a30e2a34966ef993a3425a9051d6d",
+    "license": null,
+    "entries": [
+      ".gitignore",
+      "PROMPT.md",
+      "README.md",
+      "adapters",
+      "checkpoints",
+      "configs",
+      "dashboard",
+      "docs",
+      "evidence",
+      "experiments",
+      "pyproject.toml",
+      "reports",
+      "requirements-lock.txt",
+      "scripts",
+      "src",
+      "tests"
+    ],
+    "readme_excerpt": "# SONAPSE-SUPERMIX PROMETHEAN (PROMETHEAN-full)\n\n![PROMETHEAN overview](docs/promethean_overview.webp)\n\nPROMETHEAN tests whether independently trained neural regions can exchange internal representations (closed-form Plato's Key style alignment), learn without backpropagation (Q Labs Dust, reduced scale), restructure themselves (growth and pruning), and consolidate into a small standalone model. It is a self-contained project built from [`PROMPT.md`](PROMPT.md). It does not import from the frozen MVP in `../SONAPSE-SUPERMIX-PROMETHEAN/`.\n\nEverything runs on CPU in NumPy. All results come from real runs on scikit-learn's bundled 8\u00d78 `digits` dataset (plus small generated tasks such as gridwor"
+  },
+  {
+    "name": "SONAPSE-NEXUS",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-NEXUS",
+    "status": 404
+  },
+  {
+    "name": "SONAPSE-RECURSION",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-RECURSION",
+    "status": 200,
+    "commit": "67753d7bd0156a0722649794a1dad93d6142e768",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "entries": [
+      ".gitignore",
+      "CHANGELOG.md",
+      "CODE_OF_CONDUCT.md",
+      "LICENSE",
+      "README.md",
+      "SECURITY.md",
+      "docs",
+      "pyproject.toml",
+      "results",
+      "scripts",
+      "sonapse_recursion",
+      "tests",
+      "web"
+    ],
+    "readme_excerpt": "# SONAPSE-RECURSION\n\nA CPU research laboratory for testing whether a learned neural transition can maintain another system's state, and whether a host can use the resulting computation. The first release measures autonomous emulation, fixed-resource grafts, nested state, interruptions and simulated communication.\n\n**Open [the standalone laboratory](web/index.html)** directly from disk. Select a workspace, press Run or Single step, and use Reset / replay to repeat its input. Open Backend verification results for the measured seed distributions. The offline file includes trained parameters and benchmark summaries.\n\n## Multistream imagination\n\nOpen **Multistream imagination** and add several ex"
+  },
+  {
+    "name": "SONAPSE-MORPHOGENESIS",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-MORPHOGENESIS",
+    "status": 200,
+    "commit": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "entries": [
+      ".github",
+      ".gitignore",
+      ".pre-commit-config.yaml",
+      "CITATION.cff",
+      "CODE_OF_CONDUCT.md",
+      "LICENSE",
+      "MANIFEST.in",
+      "README.md",
+      "README_MORPHOGENESIS.md",
+      "Run-Synapse.cmd",
+      "SECURITY.md",
+      "artifacts",
+      "configs",
+      "docs",
+      "examples",
+      "launch.ps1",
+      "pyproject.toml",
+      "results",
+      "schemas",
+      "scripts",
+      "sonapse_morphogenesis",
+      "synapse",
+      "tests"
+    ],
+    "readme_excerpt": "---\nlanguage:\n- en\ntags:\n- connectome\n- neuromorphic\n- weight-space-programming\n- continual-learning\n- pytorch\n- neurogenesis\n- homeostasis\n- dual-process-reasoning\nlicense: apache-2.0\n---\n\n# SONAPSE MORPHOGENESIS v2.0\n## Autonomous Developmental Connectome Intelligence, Synthetic Neuroscience & OMNI Max Mode\n\n> **Unified Platform v2.0.0 built on `Sonapse-LAB` (`0.3.0`):** Adds 14 interoperable research packages (`sonapse_morphogenesis/`), a vectorized `CompiledConnectomeEngine` (**36.51\u00d7** speedup at $N=256$) + 5-fidelity multi-compartment engine, **36 custom synthetic graft neuron families** (24 v1 + 12 v2), **21 conventional neurons**, **20 synthetic organelles** with `OrganelleArbitratio"
+  },
+  {
+    "name": "SONAPSE-CONNECTOME",
+    "url": "https://api.github.com/repos/kai9987kai/SONAPSE-CONNECTOME",
+    "status": 200,
+    "commit": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "entries": [
+      ".gitignore",
+      "CODE_OF_CONDUCT.md",
+      "CONTRIBUTING.md",
+      "LICENSE",
+      "README.md",
+      "SECURITY.md",
+      "benchmarks",
+      "config",
+      "datasets",
+      "documentation",
+      "experiments",
+      "frontend",
+      "pyproject.toml",
+      "requirements",
+      "scripts",
+      "sonapse_connectome",
+      "tests"
+    ],
+    "readme_excerpt": "# SONAPSE\u2013CONNECTOME\n\n**SONAPSE\u2013CONNECTOME** is a multiscale computational neuroscience and human connectomics simulation platform inspired by the **Human Connectome Project (HCP)** and built around the extensible **Sonapse** multi-soma neural computation architecture.\n\n> **Research Integrity Notice**: This repository implements a computational research model constrained by scientific principles. It does **not** reproduce a complete biological human brain, nor does it claim synthetic datasets, inferred tractography estimates, or computational affect/neuromodulator variables are directly measured human neurobiology.\n\n---\n\n## Key Capabilities\n\n1. **Hierarchical Anatomical Brain Atlas (34 Syste"
+  },
+  {
+    "name": "Supermix-Tether",
+    "url": "https://api.github.com/repos/kai9987kai/Supermix-Tether",
+    "status": 200,
+    "commit": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "entries": [
+      ".gitattributes",
+      ".gitignore",
+      "CODE_OF_CONDUCT.md",
+      "DATA_CARD.md",
+      "LICENSE",
+      "MODEL_CARD.md",
+      "README.md",
+      "SECURITY.md",
+      "THIRD_PARTY.md",
+      "docs",
+      "launch.ps1",
+      "outputs",
+      "pyproject.toml",
+      "review-memory.md",
+      "review-supermix.md",
+      "review-systems.md",
+      "tests",
+      "tether"
+    ],
+    "readme_excerpt": "# Supermix Tether\n\n[![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/Kai9987kai/Supermix-Tether)\n\nA small CPU-local model for testing whether visual specialists change a receiver's answers in the right way, and whether a receiver can survive zero-shot majority specialist corruption using dark-knowledge forensics and perturbation-localized invariance.\n\nTether trains a compact receiver (**2,762 parameters** in `v1`, **2,786 parameters** in `v2`) over frozen digit classifiers. It compares ordinary supervised learning (`passive`), donor dropout (`dropout`), an IIT-style intervention control (`iit`), single-loss ablations (`e"
+  },
+  {
+    "name": "Supermix-Archimedes",
+    "url": "https://api.github.com/repos/kai9987kai/Supermix-Archimedes",
+    "status": 200,
+    "commit": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "entries": [
+      "CODE_OF_CONDUCT.md",
+      "LICENSE",
+      "README.md",
+      "SECURITY.md",
+      "__pycache__",
+      "archimedes",
+      "archimedes_lab.py",
+      "checkpoints",
+      "corpus",
+      "download.log",
+      "download_models.py",
+      "fly_lab_headless.cjs",
+      "fly_run.log",
+      "inspect_ckpt.py",
+      "models",
+      "original prompt.txt",
+      "probe_accuracy.py",
+      "probe_results.json",
+      "requirements-ui.txt",
+      "test_build.py",
+      "v38_water_cycle_original.png"
+    ],
+    "readme_excerpt": "# Supermix Archimedes\n\n**Supermix Archimedes** is an experimental multi-source neural model built by grafting, distilling, fine-tuning, and connecting multiple Supermix/Omni checkpoints with a learned 22-brain Fly Lab system.\n\nRather than simply averaging weights, Archimedes integrates heterogeneous neural subsystems around the **Supermix v93** language-model trunk.\n\n[![Full Model](https://img.shields.io/badge/Hugging%20Face-Download%20Full%20Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Kai9987kai/archimedes-final-model)\n\n## Full Model Download\n\nThe complete final model is available on Hugging Face:\n\n**https://huggingface.co/Kai9987kai/archimedes-final-model**\n\nThis"
+  },
+  {
+    "name": "Supermix-Poseidon",
+    "url": "https://api.github.com/repos/kai9987kai/Supermix-Poseidon",
+    "status": 200,
+    "commit": "b92654eec10ed54598bc48e21394875e055aba38",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "entries": [
+      ".gitignore",
+      "CODE_OF_CONDUCT.md",
+      "LICENSE",
+      "README.md",
+      "Run-Poseidon.cmd",
+      "Run-Poseidon.ps1",
+      "SECURITY.md",
+      "THIRD_PARTY.md",
+      "configs",
+      "docs",
+      "licenses",
+      "poseidon",
+      "pyproject.toml",
+      "runs",
+      "tests",
+      "tools"
+    ],
+    "readme_excerpt": "# Supermix Poseidon v3.14.0: Local Research Workbench\n\n[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Supermix--Poseidon-yellow)](https://huggingface.co/Kai9987kai/Supermix-Poseidon)\n[![GitHub](https://img.shields.io/badge/GitHub-Supermix--Poseidon-blue)](https://github.com/kai9987kai/Supermix-Poseidon)\n\nPoseidon is an experimental **cognitive AI workbench** combining a trained Tidal core with optional prediction, memory, planning, adaptation, exact reasoning, and synthetic research tools. It runs locally on a conventional CPU. Version 3.14.0 is the current source identity; a source version or a passing local check does not establish a published model release.\n\nUse the CLI or b"
+  },
+  {
+    "name": "supermix-dataproject",
+    "url": "https://api.github.com/repos/kai9987kai/supermix-dataproject",
+    "status": 200,
+    "commit": "a41c39da89c949a714d6effbc171d524fdf3cdc4",
+    "license": null,
+    "entries": [
+      ".gitattributes",
+      ".gitignore",
+      "README.md",
+      "assets",
+      "contrast.py",
+      "data",
+      "dataproject.py",
+      "fusion.py",
+      "lexical.py",
+      "realdata.py",
+      "recipes.py",
+      "score_contrast.py",
+      "tests",
+      "timeseries.py"
+    ],
+    "readme_excerpt": null
+  }
+]
