@@ -19,3 +19,5 @@ For the corpus audit install scikit-learn and run python audit_data.py. For the 
 
 The standard unit suite runs against exported packages without downloading the dataset. For raw upstream development replay, add the downloaded parent rayling directory to PYTHONPATH and execute its wordparts/rowtest.py with .cache/data, wordparts and wordparts/row4 as its three positional directories. The snapshots in evidence identify the fixed source blobs. inventory.py optionally refreshes repository discovery using GitHub CLI authentication.
 For byte-matched controls run python allocation_controls.py. For runtime footprint and latency run python efficiency.py with psutil installed. Results are in reports/allocation_controls.json and reports/efficiency.json.
+
+Run python rayling_granularity.py to reconstruct both INT4 granularities from the decoded public INT8 model. This development-only control uses the upstream Rayling packer. The original floating-point checkpoint is unavailable in the cached release. See reports/reconstructed_int4.json for exact on-disk sizes and input hashes.

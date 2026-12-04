@@ -1,0 +1,22 @@
+{
+  "source": "Decoded public Rayling INT8 weights",
+  "weights_sha256": "b334db7e2411aa62bf775641afe1879a4e3c0f5d24ecdba1aeb341f07ea5f352",
+  "metadata_sha256": "fc55109f072196d41d673d30f9bddde85d3e0d0157aa4bf0f86a446de193333f",
+  "development_sha256": "8c8d11dd6265b8ab76a2daa80ec38f1e6486f2c8bdd7f90807ea57545ea573ee",
+  "results": {
+    "matrix4": {
+      "targets": 22105,
+      "bits_per_target": 5.666432885762221,
+      "top1": 0.31051798235693284,
+      "package_bytes": 141554,
+      "weights_sha256": "c4daa493c7d7d085eec0b9e2d7637b0b73233c321a6531041b1078e70da7a90a"
+    },
+    "row4": {
+      "targets": 22105,
+      "bits_per_target": 5.177156893416026,
+      "top1": 0.3602804795295182,
+      "package_bytes": 147782,
+      "weights_sha256": "2156d55a753fadf2fa4251f6a33f7bd66ffc3ab8ac2d505602ffc376f81998c0"
+    }
+  }
+}
